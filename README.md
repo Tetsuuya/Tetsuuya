@@ -1,34 +1,7 @@
-<h1 align="center">Hi 👋, I'm Rhenel Jhon Sajol</h1>
-<h3 align="center">An aspiring Full-Stack Developer from the Philippines, still learning and growing every day.</h3>
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tetsuuya&label=Profile%20views&color=0e75b6&style=flat" alt="tetsuuya" /> </p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg"><img src="assets/skyline-light.svg" alt="Rhenel Sajol, full-stack developer. 1,042 contributions in the last year, 138 active days, best day 42, longest streak 11 days, 33 public repos" width="100%"></picture>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tetsuuya" alt="tetsuuya" /></a> </p>
+I build web apps and the backend services behind them. Open to remote full-time and freelance work.
 
-- 🔭 I’m currently working on [EHco](https://github.com/Tetsuuya/ECHo-Audio_Compression.git)
+**Try something I made:** [Spark](https://spark-frontend-blond.vercel.app/), voice chat with random people &nbsp;·&nbsp; [Trailguide](https://trail-guide.vercel.app/), a campus assistant &nbsp;·&nbsp; [Dubber](https://dubber-api.onrender.com/dubbing.html), dubs videos into other languages
 
-- 🌱 I’m currently learning **Java**
-
-- 🤝 I’m looking for help with [EHco](https://github.com/Tetsuuya/ECHo-Audio_Compression.git)
-
-- 👨‍💻 All of my projects are available at [https://github.com/Tetsuuya?tab=repositories](https://github.com/Tetsuuya?tab=repositories)
-
-- 👨‍💻 My portfolio is available at [https://rhnl-jhon-sajol.vercel.app/](https://rhnl-jhon-sajol.vercel.app/)
-
-- 📫 How to reach me **rheneljhon.sajol@1.ustp.edu.ph**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://fb.com/https://www.facebook.com/tshirtnawhite" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/tshirtnawhite" height="30" width="40" /></a>
-<a href="https://instagram.com/per.seveer" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="per.seveer" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/@sajol-sh7fy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@sajol-sh7fy" height="30" width="40" /></a>
-<a href="https://discord.gg/tetsuya5579" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="tetsuya5579" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tetsuuya&show_icons=true&locale=en&layout=compact" alt="tetsuuya" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tetsuuya&show_icons=true&locale=en" alt="tetsuuya" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tetsuuya&" alt="tetsuuya" /></p>
+[Portfolio](https://rhnl-jhon-sajol.vercel.app) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/rhenel-jhon-sajol-360275324/) &nbsp;·&nbsp; [Email](mailto:sajol.rhenel123@gmail.com)
