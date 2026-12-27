@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg"><img src="assets/skyline-light.svg" alt="Rhenel Sajol, full-stack developer. 1,041 contributions in the last year, 138 active days, best day 42, longest streak 11 days, 33 public repos" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg"><img src="assets/skyline-light.svg" alt="Rhenel Sajol, full-stack developer. 1,039 contributions in the last year, 136 active days, best day 42, longest streak 11 days, 33 public repos" width="100%"></picture>
 
 I build web apps and the backend services behind them. Open to remote full-time and freelance work.
 
